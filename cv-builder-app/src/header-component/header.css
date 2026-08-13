@@ -1,0 +1,34 @@
+
+
+header {
+    height: fit-content;
+    background-color: blueviolet;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    justify-content: space-between;
+    padding: 0 2rem 0 2rem;
+
+    height: 100px;
+}
+
+header > div > p {
+    font-size: 3rem;
+}
+
+header > div:first-of-type > p::after {
+    content: 'Info';
+
+    transition: 0.3s;
+    opacity: 0;
+}
+
+header > div:first-of-type > p:hover::after {
+    
+    transition: 0.3s;
+    opacity: 100%;
+
+    color: red;
+}

@@ -1,0 +1,24 @@
+.cv-page-view {
+    background-color: greenyellow;
+
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    /* top-align so tall children grow downward and trigger scrolling */
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.cv-page-view > div:last-child {
+    min-width: 60%;
+    /* derive height from width to preserve aspect ratio (height = width * 1.44) */
+    aspect-ratio: 1 / 1.44;
+    background-color: white;
+
+    box-shadow: 0px 10px 30px 5px rgb(139, 139, 139);
+}

@@ -1,0 +1,15 @@
+
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  overflow-y: auto;
+}
+
+.app-root > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+
+  flex: 1;
+}
